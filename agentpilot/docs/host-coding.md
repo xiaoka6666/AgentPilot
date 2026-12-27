@@ -38,6 +38,7 @@ Use `python install.py --host NAME`. All hosts use the same skill; the installer
 | nanobot | `nanobot` | Its configured `workspace/skills` | `$agentpilot` |
 | DeepSeek Harness | `dsh` | `~/.agents/skills` | `/agentpilot` with skill support enabled. |
 | Grok Build | `grok` | `~/.grok/skills` | `/agentpilot` |
+| OpenClaw | `openclaw` | `~/.openclaw/skills` | Agent loads it via `skills_read`; no slash spelling. |
 | WorkBuddy | `workbuddy` | ZIP export | Import the emitted ZIP through Skills, then select it. |
 
 OpenCode, Hermes and DSH respect `XDG_CONFIG_HOME`, `HERMES_HOME` and `DSH_AGENTS_HOME`, respectively. nanobot reads its default config, falling back to workspace environment settings; use `--skill-dir` for a separate instance. For another compatible host, use `--host generic --skill-dir /its/documented/skills/path`.

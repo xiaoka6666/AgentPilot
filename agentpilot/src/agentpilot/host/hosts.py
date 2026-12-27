@@ -71,6 +71,12 @@ HOSTS = {
         "documentation": "https://github.com/xai-org/grok-build/blob/main/crates/codegen/xai-grok-pager/docs/user-guide/08-skills.md",
         "reload_note": "Start a Grok Build session and invoke /name. This installs a local Grok Build skill, not a Grok Bot cloud integration.",
     },
+    "openclaw": {
+        "name": "OpenClaw", "default_dir": ".openclaw/skills",
+        "invocation": "Use the {name} skill for this task.",
+        "documentation": "https://docs.openclaw.ai/tools/skills",
+        "reload_note": "OpenClaw lists skills in <available_skills> and loads one with the skills_read tool; install the skill into ~/.openclaw/skills (or the workspace skills/ directory) and start a new session so it is discovered.",
+    },
     "workbuddy": {
         "name": "WorkBuddy", "default_dir": None,
         "documentation": "https://open.workbuddy.cn/docs/skill",
